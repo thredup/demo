@@ -1,0 +1,22 @@
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/bootsnap-1.23.0/ext/bootsnap
+/Users/artem/.rbenv/versions/2.7.8/bin/ruby -I /Users/artem/.rbenv/versions/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260306-88350-199edzi.rb extconf.rb
+checking for fdatasync() in unistd.h... yes
+checking for fstatat() in sys/stat.h... yes
+checking for whether -D_GNU_SOURCE is accepted as CPPFLAGS... yes
+checking for whether -O3 is accepted as CFLAGS... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/bootsnap-1.23.0/ext/bootsnap
+make "DESTDIR=" clean
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/bootsnap-1.23.0/ext/bootsnap
+make "DESTDIR="
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.bundle
+ld: warning: -multiply_defined is obsolete
+ld: warning: ignoring duplicate libraries: '-lruby.2.7'
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/bootsnap-1.23.0/ext/bootsnap
+make "DESTDIR=" install
+/opt/homebrew/bin/ginstall -c -m 0755 bootsnap.bundle ./.gem.20260306-88350-10mskny/bootsnap

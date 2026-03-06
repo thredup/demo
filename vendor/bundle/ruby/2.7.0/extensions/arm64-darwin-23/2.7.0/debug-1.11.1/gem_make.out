@@ -1,0 +1,18 @@
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/debug-1.11.1/ext/debug
+/Users/artem/.rbenv/versions/2.7.8/bin/ruby -I /Users/artem/.rbenv/versions/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260306-88350-6kethx.rb extconf.rb
+creating Makefile
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/debug-1.11.1/ext/debug
+make "DESTDIR=" clean
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/debug-1.11.1/ext/debug
+make "DESTDIR="
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.bundle
+ld: warning: -multiply_defined is obsolete
+ld: warning: ignoring duplicate libraries: '-lruby.2.7'
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/debug-1.11.1/ext/debug
+make "DESTDIR=" install
+/opt/homebrew/bin/ginstall -c -m 0755 debug.bundle ./.gem.20260306-88350-1utjfle/debug

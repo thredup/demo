@@ -1,0 +1,24 @@
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/psych-5.3.1/ext/psych
+/Users/artem/.rbenv/versions/2.7.8/bin/ruby -I /Users/artem/.rbenv/versions/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260306-85664-167c264.rb extconf.rb
+creating Makefile
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/psych-5.3.1/ext/psych
+make "DESTDIR=" clean
+cd libyaml && /Applications/Xcode.app/Contents/Developer/usr/bin/make clean
+/bin/sh: line 0: cd: libyaml: No such file or directory
+make: [clean-so] Error 1 (ignored)
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/psych-5.3.1/ext/psych
+make "DESTDIR="
+compiling psych.c
+compiling psych_emitter.c
+compiling psych_parser.c
+compiling psych_to_ruby.c
+compiling psych_yaml_tree.c
+linking shared-object psych.bundle
+ld: warning: -multiply_defined is obsolete
+ld: warning: ignoring duplicate libraries: '-lruby.2.7'
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/psych-5.3.1/ext/psych
+make "DESTDIR=" install
+/opt/homebrew/bin/ginstall -c -m 0755 psych.bundle ./.gem.20260306-85664-12v8zu4

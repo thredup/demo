@@ -1,0 +1,37 @@
+"pkg-config --exists yaml-0.1"
+| pkg-config --libs yaml-0.1
+=> "-L/opt/homebrew/Cellar/libyaml/0.2.5/lib -lyaml\n"
+"clang -o conftest -I/Users/artem/.rbenv/versions/2.7.8/include/ruby-2.7.0/arm64-darwin23 -I/Users/artem/.rbenv/versions/2.7.8/include/ruby-2.7.0/ruby/backward -I/Users/artem/.rbenv/versions/2.7.8/include/ruby-2.7.0 -I. -I/Users/artem/.rbenv/versions/2.7.8/include  -D_XOPEN_SOURCE -D_DARWIN_C_SOURCE -D_DARWIN_UNLIMITED_SELECT -D_REENTRANT   -g -O2 -fno-common -pipe conftest.c  -L. -L/Users/artem/.rbenv/versions/2.7.8/lib -L. -L/Users/artem/.rbenv/versions/2.7.8/lib  -fstack-protector-strong -L/usr/local/lib  -m64   -lruby.2.7   "
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: int main(int argc, char **argv)
+4: {
+5:   return !!argv[argc];
+6: }
+/* end */
+
+"clang -o conftest -I/Users/artem/.rbenv/versions/2.7.8/include/ruby-2.7.0/arm64-darwin23 -I/Users/artem/.rbenv/versions/2.7.8/include/ruby-2.7.0/ruby/backward -I/Users/artem/.rbenv/versions/2.7.8/include/ruby-2.7.0 -I. -I/Users/artem/.rbenv/versions/2.7.8/include  -D_XOPEN_SOURCE -D_DARWIN_C_SOURCE -D_DARWIN_UNLIMITED_SELECT -D_REENTRANT   -g -O2 -fno-common -pipe conftest.c  -L. -L/Users/artem/.rbenv/versions/2.7.8/lib -L. -L/Users/artem/.rbenv/versions/2.7.8/lib  -fstack-protector-strong -L/usr/local/lib  -m64   -lruby.2.7 -L/opt/homebrew/Cellar/libyaml/0.2.5/lib -lyaml  "
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: int main(int argc, char **argv)
+4: {
+5:   return !!argv[argc];
+6: }
+/* end */
+
+| pkg-config --cflags-only-I yaml-0.1
+=> "-I/opt/homebrew/Cellar/libyaml/0.2.5/include\n"
+| pkg-config --cflags-only-other yaml-0.1
+=> "\n"
+| pkg-config --libs-only-l yaml-0.1
+=> "-lyaml\n"
+package configuration for yaml-0.1
+incflags: -I/opt/homebrew/Cellar/libyaml/0.2.5/include
+cflags: 
+ldflags: -L/opt/homebrew/Cellar/libyaml/0.2.5/lib
+libs: -lyaml
+

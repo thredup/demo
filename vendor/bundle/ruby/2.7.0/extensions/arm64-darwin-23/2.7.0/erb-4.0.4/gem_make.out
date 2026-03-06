@@ -1,0 +1,17 @@
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/erb-4.0.4/ext/erb/escape
+/Users/artem/.rbenv/versions/2.7.8/bin/ruby -I /Users/artem/.rbenv/versions/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260306-85664-djlpl4.rb extconf.rb
+creating Makefile
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/erb-4.0.4/ext/erb/escape
+make "DESTDIR=" clean
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/erb-4.0.4/ext/erb/escape
+make "DESTDIR="
+compiling escape.c
+linking shared-object erb/escape.bundle
+ld: warning: -multiply_defined is obsolete
+ld: warning: ignoring duplicate libraries: '-lruby.2.7'
+
+current directory: /Users/artem/Work/demo/vendor/bundle/ruby/2.7.0/gems/erb-4.0.4/ext/erb/escape
+make "DESTDIR=" install
+/opt/homebrew/bin/ginstall -c -m 0755 escape.bundle ./.gem.20260306-85664-1y6izud/erb
